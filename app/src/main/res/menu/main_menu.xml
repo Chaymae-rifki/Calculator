@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/menu_calculatrice"
+        android:title="Calculatrice" />
+    <item
+        android:id="@+id/menu_longueur"
+        android:title="Longueur" />
+    <item
+        android:id="@+id/menu_temperature"
+        android:title="Température" />
+    <item
+        android:id="@+id/menu_devise"
+        android:title="Devise" />
+</menu>
